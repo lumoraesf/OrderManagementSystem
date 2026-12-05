@@ -17,6 +17,8 @@ public class OrderLine {
     private int quantity;
 
     /** creates an empty line; gson needs this constructor to read lines from the json file. */
+    // hides the "never used" warning, since only gson calls this constructor (through reflection)
+    @SuppressWarnings("unused")
     private OrderLine() {
     }
 
